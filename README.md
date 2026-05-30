@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Sergey! 👋
 
-<!--
-**psergik2-boop/psergik2-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### QA Engineer | Manual & Automation Testing
 
-Here are some ideas to get you started:
+I'm passionate about software quality and learning modern testing tools.
+Currently building my skills in test automation and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack
+
+- **Languages:** Python
+- **Automation:** Selenium, Playwright
+- **API Testing:** Postman, Requests
+- **Test Framework:** Pytest
+- **Tools:** Git, GitHub, DevTools, Jira
+- **Reporting:** Allure Report
+
+---
+
+### My Projects
+
+[QA Automation Practice](https://github.com/psergik2-boop/qa-automation-practice) — Collection of API and UI automation tests.
+
+---
+
+### Contact Me
+
+- **Telegram:** [@Yiriap](https://t.me/Yiriap)
+- **Email:** p.sergik@rambler.ru
+
+---
+
+*Always learning. Always testing.*
